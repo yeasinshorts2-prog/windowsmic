@@ -1,0 +1,6 @@
+*.exe
+*.apk
+.gradle/
+build/
+local.properties
+*.pem
